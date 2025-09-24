@@ -1,0 +1,24 @@
+tomcat interview questions
+===========================
+
+1. can you pls explain the tomcat ? where you are using?
+
+2. How to run jar/war/ear files explain more on this?
+
+3. what is the diff between tomcat and jboss/wildfly?
+
+4. which version of tomcat you are using in your project?
+
+5. can you pls explain Tomcat directory structure?
+
+6. whatis the port number for tomcatserver?
+
+7. I Insatllled tomcatserver, but not able to connect  from UI, How can you troubleshhot?
+
+8. How can you check tomcat  is running on port 8080?
+
+9. How to change port number and why we need to change the port number?
+
+10. what is diff between webservers vs application servers ?
+
+11. what is the default dir of httpd?
